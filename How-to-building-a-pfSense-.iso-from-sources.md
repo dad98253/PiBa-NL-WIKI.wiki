@@ -14,8 +14,9 @@ Create VirtualMachine on your favorite hypervisor platform.
 
 # **Install / configure FreeBSD**
 
-Install the version of FreeBSD that pfsense needs. 11.1 in this case.
-allow root to login over ssh **(NEVER DO THIS on a production machine, only for testing/easy access)**
+Install the version of FreeBSD that pfsense needs. (11.1 in this case.)
+
+Allow root to login over ssh. **(NEVER DO THIS on a production machine, only for testing/easy access)**
 
 echo PermitRootLogin yes >> /etc/ssh/sshd_config
 service sshd restart
