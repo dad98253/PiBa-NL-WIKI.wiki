@@ -8,9 +8,9 @@ Hope this helps you get started at least part of the way. It is still a work in 
 
 Create VirtualMachine on your favorite hypervisor platform.
 
-*     CPU: as much as you can spare (building takes a long time and is cpu intensive.. 16 or more vCPU's can be nice to have.)
-*     Mem: 8 GB prefered, no less than 4164MB(to have zfs prefetch enabled..)
-*     Disk: 30 GB should be sufficient
+- CPU: as much as you can spare (building takes a long time and is cpu intensive.. 16 or more vCPU's can be nice to have.)
+- Mem: 8 GB prefered, no less than 4164MB(to have zfs prefetch enabled..)
+- Disk: 30 GB should be sufficient
 
 # **Install / configure FreeBSD**
 
@@ -143,13 +143,13 @@ Make sure to set the following options adapted for your domain and git-repositor
 
 Create files from their original counterparts:
 
-    /release/conf/MyFirewall*.conf 3x conf
-    /sys/amd64/conf/MyFirewall
+* /release/conf/MyFirewall*.conf 3x conf
+* /sys/amd64/conf/MyFirewall
 
 ## **== FreeBSD-ports : devel > devel ==**
 
-    /sysutils/pfSense-upgrade/files/MyFirewall-upgrade
-    /sysutils/pfSense-upgrade/files/MyFirewall-upgrade.wrapper
+* /sysutils/pfSense-upgrade/files/MyFirewall-upgrade
+* /sysutils/pfSense-upgrade/files/MyFirewall-upgrade.wrapper
 
 # **Build the sources**
 
@@ -189,9 +189,9 @@ cd /usr/MyFirewall/ && time ./build.sh --update-pkg-repo
 
 Check for progress/problems
 
-*     /usr/local/poudriere/data/logs/bulk/MyFirewall_MyFirewall_2_4_amd64-MyFirewall_devel/latest/logs
-*     /usr/local/poudriere/data/logs/bulk/latest-per-pkg/
-*     /usr/MyFirewall/logs/poudriere.log
+* /usr/local/poudriere/data/logs/bulk/MyFirewall_MyFirewall_2_4_amd64-MyFirewall_devel/latest/logs
+* /usr/local/poudriere/data/logs/bulk/latest-per-pkg/
+* /usr/MyFirewall/logs/poudriere.log
 
     >>> Signing repository... Failed!
     >>> ERROR: An error occurred trying to sign repo
@@ -239,8 +239,8 @@ cd /usr/MyFirewall/ && time ./build.sh -i iso
 
 Check for progress/problems:
 
-*     /usr/MyFirewall/logs/install_pkg_install_ports.txt
-*     /usr/MyFirewall/logs/buildworld.amd64
+* /usr/MyFirewall/logs/install_pkg_install_ports.txt
+* /usr/MyFirewall/logs/buildworld.amd64
 
 # **Troubleshooting..**
 ## **Check the logs.**
